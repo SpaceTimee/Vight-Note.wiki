@@ -1,1 +1,1 @@
-Welcome to the Vight-Note wiki!
+这里是**Vight Note Wiki**，一个关于**Vight Note**的**知识库**，你可以在这里学习**如何更好地使用使用Vight Note**!
